@@ -12,6 +12,9 @@ A lightweight, offline, single-file HTML editor for academic revision tracking a
 - Includes a freehand drawing pen with adjustable stroke width, arbitrary color selection, and a size-matched circular cursor.
 - Attaches structured editing requests to selected text as comments.
 - Provides a resizable comments panel that can be hidden to expand the document workspace.
+- Supports pasting or dropping images into the document and resizing them proportionally from either right-hand corner.
+- Highlights text across headings and paragraphs while preserving document structure.
+- Organizes file actions and review tools into separate rows and shows a comment count in the sidebar.
 - Exports either a revision-and-comments HTML or a clean-and-comments HTML.
 - Provides light, eye-care green, wood, dark, and custom editor themes.
 - Exports with a white document background regardless of the editor theme.
